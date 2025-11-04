@@ -6,7 +6,7 @@ public class DevTest
     static void main(String[] args)
     {
 Scanner in = new Scanner(System.in);
-/*
+
 // Test getNonZeroLenString
         String name = getNonZeroLenString(in, "Enter your name: ");
         System.out.println("Hello, " + name + "!");
@@ -41,7 +41,7 @@ Scanner in = new Scanner(System.in);
         // 2nd test for Library
         confirm = SafeInput.getYNConfirm(in, "Do you want to continue?");
         System.out.println("User confirmation: " + confirm);
-      */
+
         String email = getRegExString(in, "Enter your email: ", "^[\\w.]+@[\\w.]+$");
         System.out.println("Your email is: " + email);
         // 2nd test for Library
