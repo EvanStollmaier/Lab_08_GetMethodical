@@ -4,16 +4,19 @@ public class reggie {
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);
 
+        // SSN
         String ssnPattern = "^\\d{3}-\\d{2}-\\d{4}$";
-        String ssn = SafeInput.getRegExString(in, "Enter your SSN (format: XXX-XX-XXXX)", ssnPattern);
+        String ssn = SafeInput.getRegExString(in, "Enter your SSN (format: XXX-XX-XXXX): ", ssnPattern);
         System.out.println("Valid SSN entered: " + ssn);
 
+        // UC M-number
         String mNumberPattern = "^(M|m)\\d{5}$";
-        String mNumber = SafeInput.getRegExString(in, "Enter your UC Student M number (format: MXXXXX)", mNumberPattern);
+        String mNumber = SafeInput.getRegExString(in, "Enter your UC Student M number (format: MXXXXX): ", mNumberPattern);
         System.out.println("Valid M number entered: " + mNumber);
 
+        // Menu choice
         String menuPattern = "^[OoSsVvQq]$";
-        String menuChoice = SafeInput.getRegExString(in, "Enter your menu choice (O/S/V/Q)", menuPattern);
+        String menuChoice = SafeInput.getRegExString(in, "Enter your menu choice (O/S/V/Q): ", menuPattern);
         System.out.println("Valid menu choice entered: " + menuChoice);
 
         in.close();
